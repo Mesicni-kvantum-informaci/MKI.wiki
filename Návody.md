@@ -2,6 +2,17 @@
 # GitHub
 # LaTeX
 # Úlohy
+Přehled typů úloh v MKi
+| úloha | typ |
+|-------|-----|
+| U1  | Poznávačka/přiřazovačka |
+| U2  | *Kroužkovací* |
+| U3  | **Random úloha** |
+| U4  | Problémovka |
+| U5  | *Hard* |
+| A   | Astronomie |
+| K   | Kvantovka |
+| B   | Bonus |
 # Makra
 ## Příkazy
 ### `\firstpage[]{}{}`
