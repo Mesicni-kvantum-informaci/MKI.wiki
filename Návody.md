@@ -21,9 +21,9 @@ Syntax - `\proborigin{původ-úlohy}`
 ### `\imagearray[]{}{}{}{}{}{}`
 Funkce - Vytvoří řadu obrázků a centrované popisy pod nimy
 
-Argumenty - 1 nepovinný, 6 povinných
+Argumenty - 1 nepovinný [0.25] - default, 6 povinných
 
-Syntax - `\imagearray[škálování-obrázku]{cesta-k-obr.-1}{popis-obr.-1}{cesta-k-obr.-2}{popis-obr.-2}{cesta-k-obr.-3}{popis-obr.-3}`
+Syntax - `\imagearray[škálování-obrázků]{cesta-k-obr.-1}{popis-obr.-1}{cesta-k-obr.-2}{popis-obr.-2}{cesta-k-obr.-3}{popis-obr.-3}`
 
 ### `\taskframe{}{}`
 Funkce - Vytvoří rámeček s nadpisem a obsahem pro 1. úlohu (poznávačka/přiřazovačka)
@@ -52,6 +52,20 @@ Funkce - Vytvoří text _Úloha:_/_Úlohy:_ se správným odsazením
 Argumenty - 1 nepovinný `[s]` - _single_ - default, `[m]` - _multiple_
 
 Syntax - `\tasktext[s]` nebo `\tasktext[m]`
+
+### `\endqrcodes`
+Funkce - Vytvoří řadu tří qr kódů pro koncovou stránku série
+
+Argumenty - 1 nepovinný [0.3] - deafult, 6 povinných
+
+Syntax - `\imagearray[škálování-qr-kódu]{cesta-ke-qr-kódu-1}{popis-qr-kódu-1}{cesta-ke-qr-kódu-2}{popis-qr-kódu-2}{cesta-ke-qr-kódu-3}{popis-qr-kódu-3}`
+
+### `\sign`
+Funkce - Vytvoří podpis
+
+Argumenty - 3 nepovinné [mail] - default, [nomail], [Jindřich Anderle, Vojtěch Kubrycht, Michal Stroff] - default, [kvantuminformaci@gmail.com] - default
+
+Syntax - `\sign[mainl/nomail][jméno/a][email]`
 
 ## Prostředí
 ### `questions`
