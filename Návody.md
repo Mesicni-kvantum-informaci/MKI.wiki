@@ -3,8 +3,8 @@
 # LaTeX
 # Úlohy
 Přehled typů úloh v MKi
-| úloha | typ |
-|-------|-----|
+| úloha | typ | počet bodů |
+|-------|-----| ---------- |
 | U1  | Poznávačka/přiřazovačka | 3 |
 | U2  | *Kroužkovací* | 2 |
 | U3  | **Random úloha** | 2 |
