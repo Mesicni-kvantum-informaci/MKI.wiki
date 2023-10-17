@@ -5,14 +5,14 @@
 Přehled typů úloh v MKi
 | úloha | typ |
 |-------|-----|
-| U1  | Poznávačka/přiřazovačka |
-| U2  | *Kroužkovací* |
-| U3  | **Random úloha** |
-| U4  | Problémovka |
-| U5  | *Hard* |
-| A   | Astronomie |
-| K   | Kvantovka |
-| B   | Bonus |
+| U1  | Poznávačka/přiřazovačka | 3 |
+| U2  | *Kroužkovací* | 2 |
+| U3  | **Random úloha** | 2 |
+| U4  | Problémovka | 3 |
+| U5  | *Hard* | 5 |
+| A   | Astronomie | 2 |
+| K   | Kvantovka | 2 |
+| B   | Bonus | 5 |
 # Makra
 ## Příkazy
 ### `\firstpage[]{}{}`
