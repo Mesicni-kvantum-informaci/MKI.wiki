@@ -34,7 +34,7 @@ Funkce - Vytvoří řadu obrázků a centrované popisy pod nimy
 
 Argumenty - 1 nepovinný [0.25] - default, 6 povinných
 
-Syntax - `\imagearray[škálování-obrázků]{cesta-k-obr.-1}{popis-obr.-1}{cesta-k-obr.-2}{popis-obr.-2}{cesta-k-obr.-3}{popis-obr.-3}`
+Syntax - `\imagearray[škálování-obrázků]{název-obr.-1}{popis-obr.-1}{název-obr.-2}{popis-obr.-2}{název-obr.-3}{popis-obr.-3}`
 
 ### `\taskframe{}{}`
 Funkce - Vytvoří rámeček s nadpisem a obsahem pro 1. úlohu (poznávačka/přiřazovačka)
